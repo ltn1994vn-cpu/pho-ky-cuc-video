@@ -1,0 +1,9 @@
+{"length":15.8,"duck":1.2,"slow":[[9.8,11.0]],"music":{"hits":[11.0],"gain":0.8},
+"voices":[{"file":"../voices/n1.wav","at":0.12,"room":"none","gain":1.05},{"file":"../voices/m1.wav","at":4.58,"room":"small"},{"file":"../voices/m2.wav","at":7.0,"room":"small","gain":1.1},{"file":"../voices/m3.wav","at":8.3,"room":"hall","gain":1.05},{"file":"../voices/q1.wav","at":13.0,"room":"small","pitch":1.12},{"file":"../voices/m4.wav","at":14.2,"room":"small","gain":1.05}],
+"fx":[{"do":"wind","at":0,"len":4.4,"gain":0.12},{"do":"heart","at":1.55,"gain":0.35},{"do":"rumble","at":1.7,"len":2.2,"gain":0.6},{"do":"crash","at":2.62,"gain":0.45},{"do":"boom","at":2.62,"gain":0.6},{"do":"inhale","at":2.78,"len":0.4,"gain":0.3},
+{"file":"../voices/gam.wav","at":3.08,"gain":0.9,"dry":true},{"do":"wind","at":3.0,"len":2.6,"gain":0.45},
+{"do":"cloth","at":6.6,"gain":0.35},{"do":"whoosh","at":6.62,"len":0.4,"gain":0.35},{"do":"ring","at":7.0,"len":1.5,"freq":1300,"gain":0.12},{"do":"sparkle","at":7.02,"len":0.4,"gain":0.12},
+{"do":"tick","at":8.05,"gain":0.3},{"do":"tick","at":8.15,"gain":0.3},{"do":"tick","at":8.25,"gain":0.3},{"do":"tick","at":8.95,"gain":0.3},{"do":"tick","at":9.03,"gain":0.3},{"do":"heart","at":8.7,"gain":0.5},
+{"do":"whoosh","at":9.2,"len":0.7,"gain":0.6},{"do":"heart","at":10.0,"gain":0.7},{"do":"heart","at":10.5,"gain":0.8},{"do":"riser","at":9.85,"len":1.1,"gain":0.3},
+{"do":"hit","at":11.0,"gain":1.0},{"do":"boom","at":11.0,"len":2.2,"gain":0.9},{"do":"crash","at":11.02,"len":1.8,"gain":0.55},{"do":"crack","at":11.0,"gain":0.8},{"do":"glass","at":11.12,"gain":0.2},{"do":"boom","at":11.53,"len":1.4,"gain":0.6},{"do":"whoosh","at":11.5,"len":1.0,"gain":0.5},{"do":"wind","at":11.4,"len":1.7,"gain":0.3},
+{"do":"sparkle","at":12.35,"len":0.5,"gain":0.1},{"do":"cloth","at":13.0,"gain":0.3},{"do":"cloth","at":13.55,"gain":0.25},{"do":"cloth","at":14.15,"gain":0.3},{"do":"cloth","at":14.75,"gain":0.3},{"do":"cloth","at":15.3,"gain":0.3}]}
