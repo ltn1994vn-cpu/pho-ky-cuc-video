@@ -3,7 +3,7 @@ import{THREE,V3,mat,M,grp,geo}from"./gl.js";import{nz}from"./rig.js";import{merg
 const{sin,cos,PI,abs,min,max,pow,sqrt}=Math,mix=(a,b,t)=>a+(b-a)*t;const T4=(p,r=[0,0,0],s=[1,1,1])=>new THREE.Matrix4().compose(V3(...p),new THREE.Quaternion().setFromEuler(new THREE.Euler(...r)),V3(...s));
 const rn=i=>{const x=sin(i*127.1+3.7)*43758.5453;return x-Math.floor(x)};
 const thanh=(L,a,b,r,c,r2=r)=>{const A=V3(...a),B=V3(...b),d=B.clone().sub(A);L.push([new THREE.CylinderGeometry(r2,r,d.length(),8),new THREE.Matrix4().compose(A.clone().add(B).multiplyScalar(.5),new THREE.Quaternion().setFromUnitVectors(V3(0,1,0),d.normalize()),V3(1,1,1)),c])};
-export function nonLa(){return mat(21,{code:`{float r=length(o.xz);s.a=vec3(.78,.66,.42)*(.72+.35*fbm(vec3(atan(o.x,o.z)*9.,r*2.,1.)));s.a*=.80+.20*smoothstep(.0,.12,abs(fract(r*4.2)-.5));s.r=.7;s.w=.4;s.sh=.3;}`})}
+export function nonLa(){return mat(21,{code:`{float r=length(o.xz);s.a=vec3(.78,.66,.42)*(.72+.35*fbm(vec3(atan(o.x,o.z)*9.,r*2.,1.)));s.a*=.80+.20*smoothstep(.0,.12,abs(fract(r*4.2)-.5));if(!gl_FrontFacing)s.a*=.42;s.r=.7;s.w=.4;s.sh=.3;}`})}
 export function be(){const skin=[.66,.42,.31],H=body({},{skin,sx:2.0,up:"tUpper",fo:"tFore",hs:.94,pants:[.030,.030,.050],boot:"tChan",ls:.86});H.name="be";H.root.scale.setScalar(.80);
  M("tBody",toy(),null,H.torso);H.face=mat(2,{vc:1,cA:skin,kA:1,kB:3,uF:[0,1,0,0],uE:[0,.6,1,0]});M("head",H.face,null,H.head);M("tHair",mat(3,{cA:[.022,.017,.020]}),null,H.head);
  for(const s of[-1,1])M(new THREE.TorusGeometry(.42,.11,10,26),toy({vc:0,cA:[.7,.05,.06]}),[s*1.18,2.62,-.10],H.head,{r:[PI/2,s*-.35,0]});
